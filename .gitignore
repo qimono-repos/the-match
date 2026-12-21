@@ -15,5 +15,4 @@ attachments
 .env.*
 !.env.example
 /tmp
-AGENTS.md
 AGENTS.project.md
